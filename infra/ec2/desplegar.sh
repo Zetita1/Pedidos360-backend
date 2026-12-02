@@ -19,6 +19,7 @@ declare -A SERVICIOS=(
   [ms-clientes]=8083
   [ms-notificaciones]=8084
   [ms-mensajeria]=8085
+  [ms-analitica]=8086
 )
 
 for servicio in "${!SERVICIOS[@]}"; do
@@ -35,6 +36,6 @@ for servicio in "${!SERVICIOS[@]}"; do
 done
 
 echo "==> Verificando health checks"
-for puerto in 8080 8081 8082 8083 8084 8085; do
+for puerto in 8080 8081 8082 8083 8084 8085 8086; do
   ssh -i "${LLAVE}" "${USUARIO}@${HOST}" "curl -fsS http://localhost:${puerto}/actuator/health" && echo
 done
