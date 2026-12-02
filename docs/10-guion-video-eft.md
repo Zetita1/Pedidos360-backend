@@ -127,7 +127,7 @@ Que se vea el ID de la API y la URL completa.
 
 **En pantalla:** la sección de Rutas.
 
-> "Aquí están las rutas publicadas hacia los seis microservicios: productos, clientes,
+> "Aquí están las 57 rutas publicadas hacia los seis microservicios: productos, clientes,
 > pedidos, notificaciones, mensajería y analítica. Cada ruta tiene una integración HTTP que
 > apunta a la IP elástica del EC2 y al puerto del microservicio que corresponde. La IP es
 > elástica justamente para que la configuración del gateway no se rompa cuando la instancia se
@@ -175,6 +175,9 @@ pide literalmente la pauta.
 ## Minuto 4:30 – 5:15 · Todo desplegado e integrado *(9%)*
 
 **En pantalla:** consola de EC2, consola de Amplify, y el frontend funcionando.
+
+Los siete artefactos corren en la instancia: el BFF y los seis microservicios, puertos 8080
+a 8086.
 
 > "El backend corre en esta instancia EC2: los microservicios son unidades systemd, así que
 > levantan solas cuando la instancia enciende. El frontend está publicado en Amplify Hosting,
